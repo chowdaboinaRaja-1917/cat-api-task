@@ -1,0 +1,12 @@
+.cat-card{
+  transition:0.3s;
+  border-radius:15px;
+}
+
+.cat-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+.delete-btn{
+margin-left: 10px;
+}

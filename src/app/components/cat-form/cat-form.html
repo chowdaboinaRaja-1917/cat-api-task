@@ -1,0 +1,52 @@
+<!-- <h2>Add Cat</h2>
+
+<form [formGroup]="form" (ngSubmit)="submit()">
+
+  <mat-form-field appearance="outline">
+    <input matInput placeholder="Name" formControlName="name">
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <input matInput placeholder="Age" formControlName="age">
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <textarea matInput placeholder="Description"
+      formControlName="description"></textarea>
+  </mat-form-field>
+
+  <button mat-raised-button color="primary">
+  {{cat?"Update Cat":"Create Cat"}}
+  </button>
+
+</form> -->
+<app-errorsuccess [message]="message"></app-errorsuccess>
+<mat-card class="form-card">
+
+  <mat-card-title>Add / Edit Cat</mat-card-title>
+
+  <form [formGroup]="form" (ngSubmit)="submit()">
+
+    <mat-form-field appearance="outline" class="full">
+      <mat-label>Name</mat-label>
+      <input matInput formControlName="name">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="full">
+      <mat-label>Age</mat-label>
+
+      <input matInput type="text" formControlName="age" (keypress)="onlyNumbers($event)">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="full">
+      <mat-label>Description</mat-label>
+      <textarea matInput formControlName="description"></textarea>
+    </mat-form-field>
+
+    <button mat-raised-button color="primary" [disabled]="form.invalid">
+      {{isUpdate?"Update Cat":"Create Cat"}}
+    </button>
+
+  </form>
+
+</mat-card>

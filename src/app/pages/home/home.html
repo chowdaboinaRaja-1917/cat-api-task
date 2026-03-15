@@ -1,0 +1,23 @@
+<h1>🐱 Cat Manager</h1>
+
+
+
+<div class="container">
+
+  <app-cat-form [cat]="selectedCat" [messageObj] ="message" ></app-cat-form>
+<mat-progress-bar
+  *ngIf="loading()"
+  mode="indeterminate">
+</mat-progress-bar>
+  <div class="grid">
+    <app-cat-card
+      *ngFor="let cat of cats"
+      [cat]="cat"
+      (selectedCat)="select($event)"
+      (sendMessage)="messageHandler($event)"
+      >
+    </app-cat-card>
+
+  </div>
+
+</div>

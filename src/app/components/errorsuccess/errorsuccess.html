@@ -1,0 +1,7 @@
+<div class="error-container" style="display: none;" #errorMessage
+  [ngStyle]="{'background-color':message?.type=='success' ?'green':'red'}">
+  <div>{{message?.message}}</div>
+</div>
+<!-- <div class="success-container" tyle="display: none;" #successMessage>
+   <div>{{success()}}</div>
+</div> -->

@@ -1,0 +1,11 @@
+.error-container,.success-container{
+    padding: 10px;
+    background-color: red;
+    margin-bottom: 8px;
+    font-size: 18px;
+    color: white;
+    transform: translateY(-200px);
+}
+.success-container{
+    background-color: green;
+}
